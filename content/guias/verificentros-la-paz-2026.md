@@ -26,6 +26,8 @@ Según el directorio oficial de la Secretaría del Medio Ambiente del Estado de 
 | [Técnica de Servicio Integral, S.A. de C.V.](../../centro/lp-942-tecnica-de-servicio-integral-s-a-de-c-v/) (LP-942) | Av. Texcoco, No. 81, Col. Los Reyes Acaquilpan, Municipio La Paz, Estado de México, C.P. 56400 | 55 5857 5748 | 5 / 0 | [Mapa](https://www.google.com/maps?q=19.3603611,-98.9730833) |
 | [Promotora Ambiental del Oriente, S.A. de C.V.](../../centro/lp-959-promotora-ambiental-del-oriente-s-a-de-c-v/) (LP-959) | Av. Texcoco, No. 748-B, Col. La Floresta, Los Reyes, Municipio La Paz, Estado de México, C.P. 56420 | 55 5732 5481 | 10 / 3 | [Mapa](https://www.google.com/maps?q=19.3670556,-98.9907222) |
 
+\* Las coordenadas del registro oficial de LP-856 no coinciden con su dirección; el enlace busca la dirección en el mapa.
+
 ## Talleres PIREC en La Paz (1)
 
 Los talleres PIREC (Programa Integral de Reducción de Emisiones Contaminantes) reparan vehículos que no aprobaron la verificación.
